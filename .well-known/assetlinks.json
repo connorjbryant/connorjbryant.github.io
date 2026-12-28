@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.connorbryant.passtotheleft",
+        "sha256_cert_fingerprints": ["08:BA:9A:F6:4B:56:1B:FB:D6:0B:41:21:91:80:8F:5E:D1:DB:8C:DD:30:DE:C3:45:0D:A2:E0:91:64:57:92:6C"]
+      }
+    }]
